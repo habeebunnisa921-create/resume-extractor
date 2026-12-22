@@ -32,7 +32,9 @@ def extract_resume_info(raw_resume_text: str) -> dict:
     api_key = st.secrets.get("GEMINI_API_KEY") or os.environ.get("GEMINI_API_KEY")
     client = genai.Client(api_key=api_key.strip())
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash", 
+        
+        
  
         contents=f"Extract information from this resume:\n\n{raw_resume_text}",
         config=types.GenerateContentConfig(
