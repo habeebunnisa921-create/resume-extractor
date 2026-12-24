@@ -18,8 +18,8 @@ load_dotenv()
 # Step 3: Configure LLM (supports GOOGLE_API_KEY or GEMINI_API_KEY)
 if not os.getenv("GOOGLE_API_KEY") and os.getenv("GEMINI_API_KEY"):
     os.environ["GOOGLE_API_KEY"] = os.environ["GEMINI_API_KEY"]
+llm = init_chat_model("google_genai:gemini-3.5-flash-lite", temperature=0)
 
-llm = init_chat_model("google_genai:gemini-2.5-flash", temperature=0)
 
 # Step 4: Schemas & Output Parsers
 class ResumeExtraction(BaseModel):
