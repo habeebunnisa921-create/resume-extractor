@@ -1,6 +1,6 @@
 # Automated Resume Triage & Candidate Routing (Project 1)
 
-An end-to-end LLM workflow built with **LangChain LCEL**, **Google Gemini (`gemini-2.5-flash`)**, **Gradio**, **Upstash Redis**, **Langfuse**, and **Input/Output Guardrails** for automated candidate screening and HR routing.
+An end-to-end LLM workflow built with **LangChain LCEL**, **Google Gemini (`gemini-3.5-flash`)**, **Gradio**, **Upstash Redis**, **Langfuse**, and **Input/Output Guardrails** for automated candidate screening and HR routing.
 
 ## Problem Statement & Objectives
 Recruiting teams spend significant time manually reading resumes, checking role fit, flagging suspicious submissions, and drafting personalized candidate emails. This system automates resume triage by:
