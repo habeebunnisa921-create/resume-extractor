@@ -69,7 +69,7 @@ def check_guardrails(text: str) -> tuple[bool, str]:
 # --- 5. Gemini 2.5-Flash LCEL Pipeline ---
 llm = ChatGoogleGenerativeAI(
     model="gemini-3.5-flash-lite", 
-    temperature=0.2
+    temperature=0.2,
     google_api_key=os.getenv("GOOGLE_API_KEY"),
 )
 
